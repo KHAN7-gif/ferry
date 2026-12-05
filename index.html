@@ -1,4 +1,4 @@
-<!doctype html><html lang="ms"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Labuan Ferry 3D</title><style>*{box-sizing:border-box}body{margin:0;background:#143d50;color:#ecfaff;font:15px system-ui}canvas{position:fixed;inset:0;z-index:-1}header,footer{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:14px 4vw}header{background:#092535cc}h1{font-size:21px;margin:0 auto 0 0;color:#ffe195}button,select,input{font:inherit;color:inherit;background:#153b4bdc;border:1px solid #709da8;border-radius:10px;padding:10px;cursor:pointer}button.active{background:#9ce5dd;color:#082c38;font-weight:bold}main{padding:20px 4vw;min-height:72vh;pointer-events:none}.panel{pointer-events:auto;width:min(580px,100%);background:#082b3de8;border:1px solid #83b8c3;border-radius:22px;padding:20px;backdrop-filter:blur(12px)}h2{margin:0 0 8px;font-size:28px}small{color:#a8cbd3}.controls{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0}table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:13px 4px;border-bottom:1px solid #ffffff24}th{color:#b1d2da;font-size:12px}td b{font-size:18px}em{font-style:normal;color:#a4e8d7;font-size:12px}footer{position:fixed;bottom:0;background:#092535b8;width:100%}#clock{margin-right:auto}#notice{color:#ffe195}a{color:#a4e8d7}#viewLabel{position:fixed;right:4vw;top:85px;background:#092535b8;padding:10px;border-radius:9px;pointer-events:none}@media(max-width:700px){header,footer{padding:9px}main{padding:190px 10px 110px}footer{position:fixed;font-size:12px}h1{width:100%}#viewLabel{top:120px;font-size:12px}.panel{padding:14px}h2{font-size:23px}td,th{padding:9px 3px}}#weather{position:fixed;right:4vw;top:130px;width:260px;padding:15px;border:1px solid #b4e0e6;border-radius:20px;background:linear-gradient(145deg,#c8eaf1ed,#72aab9ed);color:#103b42;z-index:2;box-shadow:0 8px 30px #002b3940}#weather small{color:#244c55}#weather strong{font-size:42px;line-height:1.15}#weather select{width:100%;margin-top:10px;font-size:13px}#weather .wxrow{display:flex;justify-content:space-between;align-items:center}#wxIcon{font-size:44px}#wxStatus{display:block;margin-top:8px;font-size:11px}#weatherToggle{position:fixed;right:4vw;top:85px;z-index:3}#viewLabel{right:auto;left:4vw;top:75px;display:none}#rainLayer{position:fixed;inset:0;pointer-events:none;z-index:-0;display:none;background:repeating-linear-gradient(110deg,transparent 0 65px,#cbeeff55 66px,transparent 68px 100px);background-size:170px 190px;animation:rainfall .55s linear infinite}@keyframes rainfall{to{background-position:-50px 190px}}header,main,footer{position:relative;z-index:1}footer{position:fixed}@media(max-width:850px){#weather{top:155px;right:10px;width:210px;padding:10px}#weatherToggle{top:115px;right:10px}main{padding-top:260px;padding-bottom:150px}#weather strong{font-size:32px}#wxIcon{font-size:32px}}@media(prefers-reduced-motion:reduce){#rainLayer{animation:none}}/* iPhone responsive layout */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Labuan Ferry 3D</title><style>*{box-sizing:border-box}body{margin:0;background:#143d50;color:#ecfaff;font:15px system-ui}canvas{position:fixed;inset:0;z-index:-1}header,footer{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:14px 4vw}header{background:#092535cc}h1{font-size:21px;margin:0 auto 0 0;color:#ffe195}button,select,input{font:inherit;color:inherit;background:#153b4bdc;border:1px solid #709da8;border-radius:10px;padding:10px;cursor:pointer}button.active{background:#9ce5dd;color:#082c38;font-weight:bold}main{padding:20px 4vw;min-height:72vh;pointer-events:none}.panel{pointer-events:auto;width:min(580px,100%);background:#082b3de8;border:1px solid #83b8c3;border-radius:22px;padding:20px;backdrop-filter:blur(12px)}h2{margin:0 0 8px;font-size:28px}small{color:#a8cbd3}.controls{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0}table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:13px 4px;border-bottom:1px solid #ffffff24}th{color:#b1d2da;font-size:12px}td b{font-size:18px}em{font-style:normal;color:#a4e8d7;font-size:12px}footer{position:fixed;bottom:0;background:#092535b8;width:100%}#clock{margin-right:auto}#notice{color:#ffe195}a{color:#a4e8d7}#viewLabel{position:fixed;right:4vw;top:85px;background:#092535b8;padding:10px;border-radius:9px;pointer-events:none}@media(max-width:700px){header,footer{padding:9px}main{padding:190px 10px 110px}footer{position:fixed;font-size:12px}h1{width:100%}#viewLabel{top:120px;font-size:12px}.panel{padding:14px}h2{font-size:23px}td,th{padding:9px 3px}}#weather{position:fixed;right:4vw;top:130px;width:260px;padding:15px;border:1px solid #b4e0e6;border-radius:20px;background:linear-gradient(145deg,#c8eaf1ed,#72aab9ed);color:#103b42;z-index:2;box-shadow:0 8px 30px #002b3940}#weather small{color:#244c55}#weather strong{font-size:42px;line-height:1.15}#weather select{width:100%;margin-top:10px;font-size:13px}#weather .wxrow{display:flex;justify-content:space-between;align-items:center}#wxIcon{font-size:44px}#wxStatus{display:block;margin-top:8px;font-size:11px}#weatherToggle{position:fixed;right:4vw;top:85px;z-index:3}#viewLabel{right:auto;left:4vw;top:75px;display:none}#rainLayer{position:fixed;inset:0;pointer-events:none;z-index:-0;display:none;background:repeating-linear-gradient(110deg,transparent 0 65px,#cbeeff55 66px,transparent 68px 100px);background-size:170px 190px;animation:rainfall .55s linear infinite}@keyframes rainfall{to{background-position:-50px 190px}}header,main,footer{position:relative;z-index:1}footer{position:fixed}@media(max-width:850px){#weather{top:155px;right:10px;width:210px;padding:10px}#weatherToggle{top:115px;right:10px}main{padding-top:260px;padding-bottom:150px}#weather strong{font-size:32px}#wxIcon{font-size:32px}}@media(prefers-reduced-motion:reduce){#rainLayer{animation:none}}/* iPhone responsive layout */
 #weather[hidden],.panel[hidden]{display:none!important}
 #wxMode{color:#fff;background:#153b4b}
 @media(max-width:700px){
@@ -87,8 +87,6 @@ footer{position:relative;bottom:auto;padding:10px max(12px,env(safe-area-inset-r
 .wx-presets button[aria-pressed=true]::before{content:"";position:absolute;z-index:-1;width:33px;height:33px;border-radius:50%;background:#175648}
 .wx-presets button:focus-visible{outline:2px solid #d99038;outline-offset:-3px}
 .wx-presets svg{width:17px;height:17px}
-#weather .wx-mode-note{display:block;color:inherit;font-size:11px;margin:6px 0 0;font-weight:700}
-#weather .wx-mode-note[hidden]{display:none}
 #wxInfo{margin-top:8px}
 .wx-rainbow,.wx-gust{display:none;position:absolute;pointer-events:none}
 #weather[data-scene=rainbow]{background:radial-gradient(ellipse at 84% 9%,#fff6baaf,transparent 48%),linear-gradient(100deg,#e2f6f3 0%,#bce5e9d9 49%,#b4e2ed33 96%)}
@@ -98,9 +96,21 @@ footer{position:relative;bottom:auto;padding:10px max(12px,env(safe-area-inset-r
 @keyframes ferry-gust{from{transform:translateX(-28px);opacity:.1}to{transform:translateX(25px);opacity:.8}}
 
 @media(prefers-reduced-motion:reduce){#weather[data-scene=wind] .wx-gust{animation:none}}
+
+.ui-svg{width:22px;height:22px;display:block;margin:auto}
+#weatherToggle,#wxRefresh{width:44px;min-height:44px;padding:7px}
+#weatherToggle:focus-visible,#wxRefresh:focus-visible,.tabbar button:focus-visible,.controls button:focus-visible,footer button:focus-visible{outline:2px solid #f3db80;outline-offset:2px}
+
+.language-switch{display:flex;gap:2px;padding:2px;border-radius:12px;border:1px solid #81b1be75}
+.topline .language-switch button{font:750 11px system-ui;min-width:31px;min-height:34px;padding:3px;border:0;border-radius:8px;background:transparent;color:#d0ecef}
+.topline .language-switch button[aria-pressed=true]{background:#a3eadd;color:#09313c}
+.topline .language-switch button:focus-visible{outline:2px solid #f3db80}
+@media(max-width:340px){.topline{gap:5px}.topline .language-switch button{min-width:27px}}
 </style>
 <header class="masthead">
- <div class="topline"><h1>⚓ Labuan Ferry 3D</h1><span class="location-chip">◉ Labuan, Malaysia</span></div>
+ <div class="topline"><h1>⚓ Labuan Ferry 3D</h1><div class="language-switch" role="group" aria-label="Language / Bahasa">
+  <button type="button" data-lang="EN" aria-pressed="true" title="English" aria-label="English">EN</button><button type="button" data-lang="BM" aria-pressed="false" title="Bahasa Melayu" aria-label="Bahasa Melayu">BM</button><button type="button" data-lang="KB" aria-pressed="false" title="Kedayan Brunei (beta)" aria-label="Kedayan Brunei (beta)">KB</button>
+ </div></div>
  <section id="weather" aria-label="Cuaca semasa Labuan">
   <div class="wx-inner">
    <div class="wx-scene">
@@ -113,11 +123,11 @@ footer{position:relative;bottom:auto;padding:10px max(12px,env(safe-area-inset-r
     </div>
     <span class="wx-cloud" aria-hidden="true"></span><span class="wx-cloud alt" aria-hidden="true"></span><svg class="wx-rainbow" viewBox="0 0 240 130" aria-hidden="true" fill="none" stroke-width="5"><path stroke="#eb7d80" d="M10 126a110 110 0 0 1 220 0"/><path stroke="#efa95c" d="M15 126a105 105 0 0 1 210 0"/><path stroke="#f5d66d" d="M20 126a100 100 0 0 1 200 0"/><path stroke="#86c9a3" d="M25 126a95 95 0 0 1 190 0"/><path stroke="#85cce3" d="M30 126a90 90 0 0 1 180 0"/><path stroke="#8e9fda" d="M35 126a85 85 0 0 1 170 0"/><path stroke="#b49bd5" d="M40 126a80 80 0 0 1 160 0"/></svg><span class="wx-gust" aria-hidden="true"></span>
     <div class="wx-actions">
-     <button id="wxRefresh" type="button" aria-label="Muat semula cuaca" title="Muat semula cuaca">↻</button>
-     <button id="weatherToggle" type="button" aria-expanded="false" aria-controls="wxInfo">Butiran</button>
+     <button id="wxRefresh" type="button" aria-label="Muat semula cuaca" title="Muat semula cuaca"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 8a8 8 0 1 0 .5 7M20 3v5h-5"/></svg></button>
+     <button id="weatherToggle" type="button" aria-expanded="false" aria-controls="wxInfo" aria-label="Butiran cuaca" title="Butiran cuaca"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10h.01"/></svg></button>
     </div>
    </div>
-   <div class="wx-presets" role="group" aria-label="Pilih suasana cuaca"><button type="button" data-wx-mode="auto" aria-label="Cuaca semasa (Auto)" aria-pressed="true" title="Cuaca semasa (Auto)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></button><button type="button" data-wx-mode="clear" aria-label="Cerah" aria-pressed="false" title="Cerah"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2m12-12 2-2"/></svg></button><button type="button" data-wx-mode="cloud" aria-label="Berawan" aria-pressed="false" title="Berawan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18h11a4 4 0 0 0 0-8h-1a5.5 5.5 0 0 0-10.5 1 3.5 3.5 0 0 0 .5 7Z"/></svg></button><button type="button" data-wx-mode="wind" aria-label="Berangin" aria-pressed="false" title="Berangin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9h13a2.5 2.5 0 1 0-2.5-2.5M2 13h18a2 2 0 1 1-2 2M5 17h6a2 2 0 1 1-2 2"/></svg></button><button type="button" data-wx-mode="rain" aria-label="Hujan" aria-pressed="false" title="Hujan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 15H18a4 4 0 0 0 0-8h-1a5 5 0 0 0-9.7 1.2A3.5 3.5 0 0 0 6.5 15ZM8 18l-1 3m6-3-1 3m6-3-1 3"/></svg></button><button type="button" data-wx-mode="rainbow" aria-label="Pelangi" aria-pressed="false" title="Pelangi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 18v-2a10 10 0 0 1 20 0v2M5 18v-2a7 7 0 0 1 14 0v2M8 18v-2a4 4 0 0 1 8 0v2"/></svg></button></div><small id="wxModeNote" class="wx-mode-note" hidden role="status"></small>
+   <div class="wx-presets" role="group" aria-label="Pilih suasana cuaca"><button type="button" data-wx-mode="auto" aria-label="Cuaca semasa (Auto)" aria-pressed="true" title="Cuaca semasa (Auto)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></button><button type="button" data-wx-mode="clear" aria-label="Cerah" aria-pressed="false" title="Cerah"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2m12-12 2-2"/></svg></button><button type="button" data-wx-mode="cloud" aria-label="Berawan" aria-pressed="false" title="Berawan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18h11a4 4 0 0 0 0-8h-1a5.5 5.5 0 0 0-10.5 1 3.5 3.5 0 0 0 .5 7Z"/></svg></button><button type="button" data-wx-mode="wind" aria-label="Berangin" aria-pressed="false" title="Berangin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9h13a2.5 2.5 0 1 0-2.5-2.5M2 13h18a2 2 0 1 1-2 2M5 17h6a2 2 0 1 1-2 2"/></svg></button><button type="button" data-wx-mode="rain" aria-label="Hujan" aria-pressed="false" title="Hujan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 15H18a4 4 0 0 0 0-8h-1a5 5 0 0 0-9.7 1.2A3.5 3.5 0 0 0 6.5 15ZM8 18l-1 3m6-3-1 3m6-3-1 3"/></svg></button><button type="button" data-wx-mode="rainbow" aria-label="Pelangi" aria-pressed="false" title="Pelangi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 18v-2a10 10 0 0 1 20 0v2M5 18v-2a7 7 0 0 1 14 0v2M8 18v-2a4 4 0 0 1 8 0v2"/></svg></button></div>
    <div id="wxInfo" hidden>
     <dl class="wx-metrics">
      <div><dt>Terasa seperti</dt><dd id="wxFeels">–</dd></div>
@@ -132,23 +142,95 @@ footer{position:relative;bottom:auto;padding:10px max(12px,env(safe-area-inset-r
   </div>
  </section>
  <nav class="tabbar" aria-label="Paparan jadual feri">
-  <button data-tab="departure" class="active">Berlepas</button><button data-tab="arrival">Ketibaan</button><button data-tab="fleet">Kapal &amp; terminal</button><button data-tab="admin">Admin demo</button>
+  <button data-tab="departure" class="active" aria-label="Berlepas" title="Berlepas"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 19h18M7 15 17 5m-7 0h7v7"/></svg></button><button data-tab="arrival" aria-label="Ketibaan" title="Ketibaan"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 19h18M7 5l10 10m-7 0h7V8"/></svg></button><button data-tab="fleet" aria-label="Kapal &amp; terminal" title="Kapal &amp; terminal"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 11V6h8v5m-4-5V3M3 13l9-4 9 4-3 5H6Zm0 8q2-2 4 0t5 0 5 0 4 0"/></svg></button><button data-tab="admin" aria-label="Admin demo" title="Admin demo"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="currentColor"/><circle cx="15" cy="12" r="2" fill="currentColor"/><circle cx="10" cy="18" r="2" fill="currentColor"/></svg></button>
  </nav>
 </header>
 <div id="viewLabel">SIMULASI 3D · TERMINAL RORO</div><div id="rainLayer"></div>
-<main><section class="panel" id="panel"></section></main><footer><span id="clock"></span><button id="terminal">Tukar terminal</button><button id="hide">Sembunyi jadual</button><button id="reset">Reset kamera</button></footer><script>
-let tab='departure',type='All',terminal='RoRo',night=false,hidden=false;const rows=[{id:1,type:'RoRo',dest:'Menumbok',out:'07:30',in:'09:00'},{id:2,type:'Express',dest:'Serasa, Brunei',out:'09:00',in:'10:30'},{id:3,type:'RoRo',dest:'Menumbok',out:'13:30',in:'15:00'},{id:4,type:'Express',dest:'Serasa, Brunei',out:'15:00',in:'16:30'}];let date=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Kuching'});function render(){let p=document.querySelector('#panel');p.hidden=hidden;document.querySelectorAll('[data-tab]').forEach(b=>{b.classList.toggle('active',b.dataset.tab===tab);b.setAttribute('aria-pressed',String(b.dataset.tab===tab))});document.querySelector('#viewLabel').textContent='SIMULASI 3D · TERMINAL '+terminal.toUpperCase();let head='<small id="notice">PROTOTYPE · DATA CONTOH, BUKAN JADUAL RASMI</small>';if(tab==='fleet'){p.innerHTML=head+'<h2>Kapal & terminal</h2><p>Pilih terminal untuk menukar kamera dan model kapal.</p><div class="controls"><button onclick="chooseTerminal(\'RoRo\')">RoRo · Kenderaan</button><button onclick="chooseTerminal(\'Express\')">Express · Penumpang</button></div><p>Model terminal dan kapal adalah ilustrasi, bukan kedudukan GPS sebenar.</p><a href="https://ferirorolabuan.com/" target="_blank">Rujukan jadual RoRo ↗</a>';return}if(tab==='admin'){p.innerHTML=head+'<h2>Admin · Jadual demo</h2><p>Ubah masa contoh untuk sesi ini.</p>'+rows.map(r=>`<p>${r.type} · ${r.dest}<br><input type="time" value="${r.out}" onchange="rows.find(r=>r.id===${r.id}).out=this.value"> → <input type="time" value="${r.in}" onchange="rows.find(r=>r.id===${r.id}).in=this.value"></p>`).join('');return}let filtered=rows.filter(r=>type==='All'||r.type===type);p.innerHTML=head+`<h2>${tab==='departure'?'Berlepas dari Labuan':'Ketibaan ke Labuan'}</h2><small>Waktu Malaysia · GMT+8</small><div class="controls"><input aria-label="Tarikh" type="date" value="${date}" onchange="date=this.value"><button onclick="filter('All')" class="${type==='All'?'active':''}">Semua</button><button onclick="filter('RoRo')" class="${type==='RoRo'?'active':''}">RoRo</button><button onclick="filter('Express')" class="${type==='Express'?'active':''}">Express</button></div><table><thead><tr><th>MASA</th><th>${tab==='departure'?'DESTINASI':'ASAL'}</th><th>FERI</th><th>STATUS</th></tr></thead><tbody>${filtered.map(r=>`<tr onclick="chooseTerminal('${r.type}')" style="cursor:pointer"><td><b>${tab==='departure'?r.out:r.in}</b></td><td>${r.dest}</td><td>${r.type}</td><td><em>Contoh</em></td></tr>`).join('')}</tbody></table><small>Tekan perjalanan untuk melihat terminal. Semua masa ialah dummy; tarikh tidak memuatkan data rasmi.</small>`}function filter(t){type=t;if(t!=='All')chooseTerminal(t);render()}function chooseTerminal(t){terminal=t;render();window.dispatchEvent(new Event('terminalchange'))}document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;hidden=false;render()});document.querySelector('#terminal').onclick=()=>chooseTerminal(terminal==='RoRo'?'Express':'RoRo');document.querySelector('#hide').onclick=()=>{hidden=!hidden;document.querySelector('#hide').textContent=hidden?'Tunjuk jadual':'Sembunyi jadual';render()};setInterval(()=>document.querySelector('#clock').textContent='Labuan · '+new Date().toLocaleString('ms-MY',{timeZone:'Asia/Kuching'}),1000);render();
-let wxMode='auto',wxCurrent=null,wxScene='clear';
+<main><section class="panel" id="panel"></section></main><footer><span id="clock"></span><button id="terminal" aria-label="Tukar terminal" title="Tukar terminal"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8h16m-5-5 5 5-5 5m5 3H4m5-5-5 5 5 5"/></svg></button><button id="hide" aria-label="Sembunyi jadual" title="Sembunyi jadual"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3l18 18M10 10a3 3 0 0 0 4 4M8 5a12 12 0 0 1 4-.6c6 0 10 7.6 10 7.6a19 19 0 0 1-3 3.5M5 7a20 20 0 0 0-3 5s4 7.6 10 7.6a10 10 0 0 0 4-.8"/></svg></button><button id="reset" aria-label="Reset kamera" title="Reset kamera"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8V4l5 1 2-2h4l2 2h5v4m0 7v4h-5l-2 2h-4l-2-2H3v-4"/><circle cx="12" cy="12" r="4"/></svg></button></footer><script>
+const ferrylang={
+'Cuaca semasa · Labuan':['Current weather · Labuan','Cuaca masani · Labuan'],
+'Cuaca semasa Labuan':['Current Labuan weather','Cuaca Labuan masani'],
+'Memuatkan cuaca…':['Loading weather…','Manunggu cuaca…'],
+'Angin –':['Wind –','Angin –'],
+'Angin':['Wind','Angin'],
+'Butiran cuaca':['Weather details','Maklumat cuaca'],
+'Muat semula cuaca':['Refresh weather','Kemas kini cuaca'],
+'Open-Meteo · Menunggu data':['Open-Meteo · Waiting for data','Open-Meteo · Manunggu data'],
+'Terasa seperti':['Feels like','Asa macam'],
+'Kelembapan':['Humidity','Kalambapan'],
+'Kebarangkalian hujan*':['Chance of rain*','Kamungkinan hujan*'],
+'*Anggaran bagi jam semasa.':['*Estimate for the current hour.','*Anggaan bagi jam masani.'],
+'Suasana 3D':['3D scene','Suasana 3D'],
+'(bacaan kekal cuaca sebenar)':['(readings stay live)','(bacaan ikut cuaca sabanaa)'],
+'Cuaca semasa (Auto)':['Current weather (Auto)','Cuaca masani (Auto)'],
+'Pilih suasana cuaca':['Choose a weather scene','Pilih suasana cuaca'],
+'Cerah':['Clear','Caah'],'Berawan':['Cloudy','Baawan'],'Berangin':['Windy','Baangin'],'Berkabus':['Foggy','Bakabus'],'Hujan':['Rain','Hujan'],'Ribut petir':['Thunderstorm','Ibut patii'],'Pelangi':['Rainbow','Palangi'],'Malam':['Night','Malam'],
+'Paparan jadual feri':['Ferry schedule views','Papaan jadual fai'],
+'Berlepas':['Departures','Batalak'],'Ketibaan':['Arrivals','Tiba di Labuan'],'Kapal & terminal':['Ferries & terminals','Kapal & taminal'],'Admin demo':['Demo admin','Admin contoh'],
+'Tukar terminal':['Switch terminal','Tuka taminal'],'Sembunyi jadual':['Hide schedule','Sambunyi jadual'],'Tunjuk jadual':['Show schedule','Tunjuk jadual'],'Reset kamera':['Reset camera','Atu samula kamaa'],
+'PROTOTYPE · DATA CONTOH, BUKAN JADUAL RASMI':['PROTOTYPE · SAMPLE DATA, NOT AN OFFICIAL TIMETABLE','CUBAAN · DATA CONTOH, BUKAN JADUAL ASMI'],
+'Berlepas dari Labuan':['Departures from Labuan','Batalak dai Labuan'],
+'Ketibaan ke Labuan':['Arrivals in Labuan','Tiba di Labuan'],
+'Waktu Malaysia · GMT+8':['Malaysia time · GMT+8','Waktu Malaysia · GMT+8'],
+'Tarikh':['Date','Taikh'],'MASA':['TIME','MASA'],'DESTINASI':['DESTINATION','TUJUAN'],'ASAL':['ORIGIN','ASAL'],'FERI':['FERRY','FAI'],'STATUS':['STATUS','STATUS'],'Contoh':['Sample','Contoh'],
+'Semua jenis feri':['All ferry types','Samua jenis fai'],'Tapis RoRo':['Filter RoRo','Tapis RoRo'],'Tapis Express':['Filter Express','Tapis Express'],
+'Tekan perjalanan untuk melihat terminal. Semua masa ialah dummy; tarikh tidak memuatkan data rasmi.':['Tap a service to view its terminal. Times are samples; the date does not load official data.','Takan satu pajalanan untuk meliat taminal. Masa ani contoh saja; taikh inda memuat data asmi.'],
+'Pilih terminal untuk menukar kamera dan model kapal.':['Choose a terminal to switch the camera and ferry model.','Pilih taminal untuk batuka kamaa sama model kapal.'],
+'Pilih terminal RoRo · Kenderaan':['Choose RoRo terminal · Vehicles','Pilih taminal RoRo · Kandaan'],
+'Pilih terminal Express · Penumpang':['Choose Express terminal · Passengers','Pilih taminal Express · Panumpang'],
+'Model terminal dan kapal adalah ilustrasi, bukan kedudukan GPS sebenar.':['The terminal and ferry models are illustrative, not live GPS positions.','Model taminal sama kapal ani gambaan saja, bukan kadudukan GPS sabanaa.'],
+'Rujukan jadual RoRo ↗':['RoRo schedule reference ↗','Ujukan jadual RoRo ↗'],
+'Admin · Jadual demo':['Admin · Demo timetable','Admin · Jadual contoh'],
+'Ubah masa contoh untuk sesi ini.':['Edit sample times for this session.','Ubah masa contoh untuk sesi ani.'],
+'Cuaca tidak tersedia':['Weather unavailable','Cuaca inda dapat dipapakan'],
+'Open-Meteo · Bacaan lama, gagal dikemas kini':['Open-Meteo · Last reading, refresh failed','Open-Meteo · Bacaan lama, inda dapat dikemas kini'],
+'Open-Meteo · Cuba muat semula':['Open-Meteo · Try refreshing','Open-Meteo · Cuba muat samula'],
+'SIMULASI 3D · TERMINAL ':['3D SIMULATION · TERMINAL ','SIMULASI 3D · TAMINAL '],
+' km/j':[' km/h',' km/j']
+};
+let ferryLang='EN';
+try{const saved=localStorage.getItem('labuan-ferry-language');if(['EN','BM','KB'].includes(saved))ferryLang=saved}catch{}
+function tr(text){const entry=ferrylang[text];return (ferryLang==='EN'?entry?.[0]:ferryLang==='KB'?entry?.[1]:null)??text}
+function translationTargets(root){
+ const out=[],walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+ for(let node=walker.nextNode();node;node=walker.nextNode()){
+  const value=node.nodeValue,key=value.trim();
+  const icon=key.match(/^(\p{Extended_Pictographic}|☾)\uFE0F?\s+/u)?.[0]||'';
+  const literal=icon?key.slice(icon.length):key;
+  if(Object.hasOwn(ferrylang,literal))out.push(()=>{node.nodeValue=value.replace(key,icon+tr(literal))});
+ }
+ for(const node of [root,...root.querySelectorAll('[aria-label],[title]')]){
+  for(const attr of ['aria-label','title']){
+   const key=node.getAttribute(attr);
+   if(key&&Object.hasOwn(ferrylang,key))out.push(()=>node.setAttribute(attr,tr(key)));
+  }
+ }
+ return out;
+}
+const staticTranslations=[...document.querySelectorAll('.masthead,footer')].flatMap(translationTargets);
+function applyLanguage(){
+ document.documentElement.lang={EN:'en',BM:'ms-MY',KB:'ms-BN-x-kedayan'}[ferryLang];
+ staticTranslations.forEach(apply=>apply());
+ document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===ferryLang)));
+ updateScheduleToggle();
+ render();
+ paintWeatherCopy();
+}
+document.querySelectorAll('[data-lang]').forEach(button=>button.onclick=()=>{
+ ferryLang=button.dataset.lang;
+ try{localStorage.setItem('labuan-ferry-language',ferryLang)}catch{}
+ applyLanguage();
+});
+
+let tab='departure',type='All',terminal='RoRo',night=false,hidden=false;const rows=[{id:1,type:'RoRo',dest:'Menumbok',out:'07:30',in:'09:00'},{id:2,type:'Express',dest:'Serasa, Brunei',out:'09:00',in:'10:30'},{id:3,type:'RoRo',dest:'Menumbok',out:'13:30',in:'15:00'},{id:4,type:'Express',dest:'Serasa, Brunei',out:'15:00',in:'16:30'}];let date=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Kuching'});function render(){renderSchedule();translationTargets(document.querySelector('#panel')).forEach(apply=>apply());}function renderSchedule(){let p=document.querySelector('#panel');p.hidden=hidden;document.querySelectorAll('[data-tab]').forEach(b=>{b.classList.toggle('active',b.dataset.tab===tab);b.setAttribute('aria-pressed',String(b.dataset.tab===tab))});document.querySelector('#viewLabel').textContent=tr('SIMULASI 3D · TERMINAL ')+terminal.toUpperCase();let head='<small id="notice">PROTOTYPE · DATA CONTOH, BUKAN JADUAL RASMI</small>';if(tab==='fleet'){p.innerHTML=head+'<h2>Kapal & terminal</h2><p>Pilih terminal untuk menukar kamera dan model kapal.</p><div class="controls"><button onclick="chooseTerminal(\'RoRo\')" aria-label="Pilih terminal RoRo · Kenderaan" title="Pilih terminal RoRo · Kenderaan"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 16h16v-4l-3-2-2-4H8l-2 4-2 2Zm2-6h11"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></button><button onclick="chooseTerminal(\'Express\')" aria-label="Pilih terminal Express · Penumpang" title="Pilih terminal Express · Penumpang"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="6" r="2.6"/><path d="M6 20v-3a6 6 0 0 1 12 0v3Z"/></svg></button></div><p>Model terminal dan kapal adalah ilustrasi, bukan kedudukan GPS sebenar.</p><a href="https://ferirorolabuan.com/" target="_blank">Rujukan jadual RoRo ↗</a>';return}if(tab==='admin'){p.innerHTML=head+'<h2>Admin · Jadual demo</h2><p>Ubah masa contoh untuk sesi ini.</p>'+rows.map(r=>`<p>${r.type} · ${r.dest}<br><input type="time" value="${r.out}" onchange="rows.find(r=>r.id===${r.id}).out=this.value"> → <input type="time" value="${r.in}" onchange="rows.find(r=>r.id===${r.id}).in=this.value"></p>`).join('');return}let filtered=rows.filter(r=>type==='All'||r.type===type);p.innerHTML=head+`<h2>${tab==='departure'?'Berlepas dari Labuan':'Ketibaan ke Labuan'}</h2><small>Waktu Malaysia · GMT+8</small><div class="controls"><input aria-label="Tarikh" type="date" value="${date}" onchange="date=this.value"><button onclick="filter('All')" class="${type==='All'?'active':''}" aria-label="Semua jenis feri" title="Semua jenis feri"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16M4 12h16M4 19h16"/><path d="M4 5h.1M4 12h.1M4 19h.1"/></svg></button><button onclick="filter('RoRo')" class="${type==='RoRo'?'active':''}" aria-label="Tapis RoRo" title="Tapis RoRo"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 16h16v-4l-3-2-2-4H8l-2 4-2 2Zm2-6h11"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></button><button onclick="filter('Express')" class="${type==='Express'?'active':''}" aria-label="Tapis Express" title="Tapis Express"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="6" r="2.6"/><path d="M6 20v-3a6 6 0 0 1 12 0v3Z"/></svg></button></div><table><thead><tr><th>MASA</th><th>${tab==='departure'?'DESTINASI':'ASAL'}</th><th>FERI</th><th>STATUS</th></tr></thead><tbody>${filtered.map(r=>`<tr onclick="chooseTerminal('${r.type}')" style="cursor:pointer"><td><b>${tab==='departure'?r.out:r.in}</b></td><td>${r.dest}</td><td>${r.type}</td><td><em>Contoh</em></td></tr>`).join('')}</tbody></table><small>Tekan perjalanan untuk melihat terminal. Semua masa ialah dummy; tarikh tidak memuatkan data rasmi.</small>`}function filter(t){type=t;if(t!=='All')chooseTerminal(t);render()}function chooseTerminal(t){terminal=t;render();window.dispatchEvent(new Event('terminalchange'))}document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;hidden=false;render()});document.querySelector('#terminal').onclick=()=>chooseTerminal(terminal==='RoRo'?'Express':'RoRo');document.querySelector('#hide').onclick=()=>{hidden=!hidden;updateScheduleToggle();render()};function updateScheduleToggle(){const control=document.querySelector('#hide'),label=tr(hidden?'Tunjuk jadual':'Sembunyi jadual');control.setAttribute('aria-label',label);control.setAttribute('title',label);control.innerHTML=hidden?'<svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 12s4-7.6 10-7.6S22 12 22 12s-4 7.6-10 7.6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>':'<svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3l18 18M10 10a3 3 0 0 0 4 4M8 5a12 12 0 0 1 4-.6c6 0 10 7.6 10 7.6a19 19 0 0 1-3 3.5M5 7a20 20 0 0 0-3 5s4 7.6 10 7.6a10 10 0 0 0 4-.8"/></svg>';}setInterval(()=>document.querySelector('#clock').textContent='Labuan · '+new Date().toLocaleString(ferryLang==='EN'?'en-MY':'ms-MY',{timeZone:'Asia/Kuching'}),1000);render();
+let wxMode='auto',wxCurrent=null,wxScene='clear',wxWeatherStatus='loading',wxChance=null;
 const el=id=>document.getElementById(id);
 function weatherKind(code){return code>=95?'storm':code>=51?'rain':code>=1?'cloud':'clear'}
 function updateWeatherScene(){
  const hour=Number(new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kuching',hour:'2-digit',hourCycle:'h23'}).format(new Date()));
  night=wxMode==='night'||(wxMode==='auto'&&(wxCurrent?wxCurrent.is_day===0:hour<6||hour>=18));
  wxScene=wxMode==='auto'?(wxCurrent?weatherKind(wxCurrent.weather_code):'clear'):wxMode;
- const labels={clear:'Cerah',cloud:'Berawan',wind:'Berangin',rain:'Hujan',rainbow:'Pelangi',storm:'Ribut petir',night:'Malam'};
  document.querySelectorAll('[data-wx-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.wxMode===wxMode)));
- el('wxModeNote').hidden=wxMode==='auto';
- el('wxModeNote').textContent=wxMode==='auto'?'':'Simulasi · '+labels[wxMode];
  el('weather').dataset.scene=['rain','storm'].includes(wxScene)?wxScene:night?'night':wxScene;
  el('rainLayer').style.display=['rain','storm'].includes(wxScene)?'block':'none';
  window.dispatchEvent(new Event('lightchange'));
@@ -173,23 +255,33 @@ async function fetchWeather(){
   const data=await response.json(),reading=data.current;
   if(!reading||!Number.isFinite(reading.temperature_2m)||!Number.isFinite(reading.weather_code)||typeof reading.time!=='string')throw Error('Data cuaca');
   wxCurrent=reading;
+  const tick=data.hourly?.time?.indexOf(reading.time.slice(0,13)+':00')??-1;
+  wxChance=data.hourly?.precipitation_probability?.[tick];
+  wxWeatherStatus='current';
+ }catch{
+  wxWeatherStatus='error';
+ }finally{clearTimeout(timeout);refresh.disabled=false;paintWeatherCopy();updateWeatherScene()}
+}
+function paintWeatherCopy(){
+ const reading=wxCurrent;
+ if(reading){
   const kind=weatherKind(reading.weather_code),day=reading.is_day===1;
   el('wxTemp').textContent=measure(reading.temperature_2m,'°C');
   el('wxIcon').textContent=({clear:day?'☀':'☾',cloud:'☁',rain:'🌧',storm:'⛈'})[kind];
-  el('wxDesc').textContent=({clear:'Cerah',cloud:reading.weather_code>=45?'Berkabus':'Berawan',rain:'Hujan',storm:'Ribut petir'})[kind];
-  const wind=measure(reading.wind_speed_10m,' km/j');
-  el('wxDetails').textContent='Angin '+wind;
+  el('wxDesc').textContent=tr(({clear:'Cerah',cloud:reading.weather_code>=45?'Berkabus':'Berawan',rain:'Hujan',storm:'Ribut petir'})[kind]);
+  const wind=measure(reading.wind_speed_10m,tr(' km/j'));
+  el('wxDetails').textContent=tr('Angin')+' '+wind;
   el('wxWind').textContent=wind;
   el('wxFeels').textContent=measure(reading.apparent_temperature,'°C');
   el('wxHumidity').textContent=measure(reading.relative_humidity_2m,'%');
-  const tick=data.hourly?.time?.indexOf(reading.time.slice(0,13)+':00')??-1;
-  el('wxRainChance').textContent=measure(data.hourly?.precipitation_probability?.[tick],'%');
-  el('wxStatus').textContent='Open-Meteo · '+reading.time.slice(0,10).split('-').reverse().join('/')+' '+reading.time.slice(11,16)+' MYT';
- }catch{
-  if(!wxCurrent)el('wxDesc').textContent='Cuaca tidak tersedia';
-  el('wxStatus').textContent=wxCurrent?'Open-Meteo · Bacaan lama, gagal dikemas kini':'Open-Meteo · Cuba muat semula';
- }finally{clearTimeout(timeout);refresh.disabled=false;updateWeatherScene()}
+  el('wxRainChance').textContent=measure(wxChance,'%');
+ }else{
+  el('wxDesc').textContent=tr(wxWeatherStatus==='loading'?'Memuatkan cuaca…':'Cuaca tidak tersedia');
+  el('wxDetails').textContent=tr('Angin –');
+ }
+ el('wxStatus').textContent=wxWeatherStatus==='current'?'Open-Meteo · '+reading.time.slice(0,10).split('-').reverse().join('/')+' '+reading.time.slice(11,16)+' MYT':tr(wxWeatherStatus==='loading'?'Open-Meteo · Menunggu data':reading?'Open-Meteo · Bacaan lama, gagal dikemas kini':'Open-Meteo · Cuba muat semula');
 }
+applyLanguage();
 el('wxRefresh').onclick=fetchWeather;
 updateWeatherScene();
 fetchWeather();
